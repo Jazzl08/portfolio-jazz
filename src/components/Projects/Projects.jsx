@@ -14,6 +14,22 @@ export default function Projects() {
 
     const projects = [
         {
+            id: 'cms',
+            year: 'November 2026',
+            titleKey: 'proj.cms.title',
+            descKey: 'proj.cms.desc',
+            roleKey: 'proj.cms.role',
+            tech: [
+                dev('Next.js', 'nextjs', '128, 128, 128', { className: 'nextjs-icon' }),
+                dev('TypeScript', 'typescript', '49, 120, 198'),
+                dev('Prisma', 'prisma', '90, 103, 216', { className: 'nextjs-icon' }),
+                dev('PostgreSQL', 'postgresql', '51, 103, 145'),
+                dev('React', 'react', '97, 218, 251')
+            ],
+            links: { github: '#', demo: '#' },
+            features: []
+        },
+        {
             id: 'notetaker',
             year: 'Oktober 2026',
             titleKey: 'proj.notetaker.title',
